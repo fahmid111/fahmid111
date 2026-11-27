@@ -5,24 +5,28 @@
 
 ### Hi 👋, I'm Abu Humayed Azim Fahmid
 
-I'm a 4th-year student at Bangladesh University of Engineering and Technology (BUET). As a Computer Science and Engineering undergraduate, I've delved deep into both software development and research, exploring various domains and technologies. My projects range from web applications to traffic simulations, and my research work delves into the intricacies of road traffic networks, cybersecurity, and bioinformatics.
+I'm a **PhD student in Computational Biology and Bioinformatics at the University of Southern California (USC)**, affiliated with the Quantitative and Computational Biology (QCB) program. I graduated from the Department of Computer Science and Engineering at Bangladesh University of Engineering and Technology (BUET), where I developed a strong foundation in computer science, machine learning and computational research.
+
+Before joining USC, I served as a Lecturer in the Department of Computer Science and Engineering at United International University (UIU), where I taught undergraduate courses and labs.
+
+My research interests lie at the intersection of computational biology, machine learning, and genomics, with a particular focus on understanding complex biological systems through computational approaches.
 
 - 🔭 **Research Interests:**
+  - Computational Biology and Bioinformatics.
+  - Long-read sequencing and transcriptomics.
+  - Nonsense-mediated mRNA decay (NMD) and RNA regulation.
+  - Machine Learning and Deep Learning for biological data.
+  - Genomics and structural variation analysis.
 
-  - Bioinformatics, Machine Learning and Natural Language Processing.
-  - Detection of structural variants in human genetic diversity from long reads.
-  - Cyber Threat Intelligence involving vulnerability detection.
-  - Traffic simulator for road traffic networks.
-
-- 📚 **Currently Learning:**
-
-  - Diving deep into the realms of Machine Learning and Deep Learning.
-  - Exploring Natural Language Processing (NLP) and its applications.
+- 📚 **Currently Exploring:**
+  - Single-cell transcriptomics and long-read RNA sequencing.
+  - Computational methods for studying RNA processing and gene regulation.
+  - Statistical modeling and machine learning for biological discovery.
 
 - 👯 **Collaboration:**
+  - Open to research collaborations in computational biology, bioinformatics, and machine learning.
+  - Always interested in exploring interdisciplinary research and building impactful computational tools.
 
-  - Open for collaborations on research projects related to my areas of interest.
-  - Open for joining hands on web development projects.
 
 
 <!--## Connect with me:
